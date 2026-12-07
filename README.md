@@ -1,32 +1,34 @@
 # Менеджмент в профессиональной деятельности РПО
 
-Учебные работы по дисциплине «Менеджмент в профессиональной деятельности РПО»: практические задания, кейсы и домашние работы.
+Учебный репозиторий: выполненные работы, домашние задания и материалы преподавателя.
 
-## Занятия и практические работы
+## Структура
 
-| № | Тема | Word |
-|:--:|---|:--:|
-| 01 | [Основы и история менеджмента](lesson_01/) | [Скачать](lesson_01/original.docx) |
-| 02 | [Организации и их виды](lesson_02/) | [Скачать](lesson_02/original.docx) |
-| 03 | [Система менеджмента CoffeeTime](lesson_03/) | [Скачать](lesson_03/original.docx) |
-| 04 | [Сравнение «Аэрофлота» и S7 Airlines](lesson_04/) | [Скачать](lesson_04/original.docx) |
-| 05 | [Планирование и контроль в IT-проекте](lesson_05/) | [Скачать](lesson_05/original.docx) |
-| 06 | [Карта рисков](lesson_06/) | [Скачать](lesson_06/original.docx) |
-| 07 | [SWOT-анализ IT-проектов](lesson_07/) | [Скачать](lesson_07/original.docx) |
-
-> Номера занятий соответствуют текущему порядку файлов в репозитории и могут отличаться от расписания.
+| Раздел | Содержание |
+|:---|:---|
+| [homework](homework/README.md) | Домашние задания |
+| [practice](practice/README.md) | Практические, самостоятельные и проектные работы |
+| [materials](materials/README.md) | Презентации и условия заданий |
 
 ## Домашние задания
 
-| № | Тема | Markdown | Word |
-|:--:|---|:--:|:--:|
-| 04 | Идентификация и оценка рисков IT-проектов (мобильный банк) | [Открыть](homework/homework_04/) | [Скачать](homework/homework_04/original.docx) |
+| № | Работа | Материалы |
+|:---:|:---|:---|
+| 4 | [Оценка рисков мобильного банка](homework/homework_04/README.md) | [Word](homework/homework_04/original.docx) · [Условие](materials/homework_04_assignment.docx) |
 
-## Как устроен репозиторий
+## Практические работы
 
-- `lesson_XX/` — материалы занятий и практические работы.
-- `homework/homework_XX/` — домашние задания по номерам.
-- `README.md` внутри папки — версия работы в Markdown, которую можно читать на GitHub.
-- `original.docx` — исходная Word-версия работы.
+| Работа | Отчёт Word | Условие |
+|:---|:---:|:---:|
+| [История развития менеджмента](practice/lesson_01/README.md) | [Word](practice/lesson_01/original.docx) | [PDF](materials/history_assignment.pdf) |
+| [Организации и их виды](practice/lesson_02/README.md) | [Word](practice/lesson_02/original.docx) | [PDF](materials/organizations_assignment.pdf) |
+| [Система менеджмента CoffeeTime](practice/lesson_03/README.md) | [Word](practice/lesson_03/original.docx) | [PDF](materials/coffeetime_assignment.pdf) |
+| [Сравнение Аэрофлота и S7 Airlines](practice/lesson_04/README.md) | [Word](practice/lesson_04/original.docx) | [PDF](materials/comparison_assignment.pdf) |
+| [Планирование и контроль IT-проектов](practice/lesson_05/README.md) | [Word](practice/lesson_05/original.docx) | [PDF](materials/planning_assignment.pdf) |
+| [Самостоятельная работа — карта рисков](practice/lesson_06/README.md) | [Word](practice/lesson_06/original.docx) | [PDF](materials/risk_map_assignment.pdf) |
+| [SWOT-анализ IT-проектов](practice/lesson_07/README.md) | [Word](practice/lesson_07/original.docx) | [PDF](materials/swot_assignment.pdf) |
+| [RACI-матрица «Умный город»](practice/raci_smart_city/README.md) | [Word](practice/raci_smart_city/report.docx) | [PDF](materials/raci_assignment.pdf) |
 
-Новые работы добавляются в соответствующую папку, после чего ссылка на них появляется в таблице выше.
+## Как пользоваться
+
+Открой ссылку на работу для просмотра Markdown или скачай Word-отчёт. Презентации и исходные условия находятся в разделе материалов. Номера старых папок сохранены как идентификаторы работ, а не как подтверждённые номера уроков.
